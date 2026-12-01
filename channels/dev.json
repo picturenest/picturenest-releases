@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1-dev.6",
+  "version": "1.0.1-dev.7",
   "compatible": "picturenest-cm4",
-  "bundle": "https://github.com/picturenest/picturenest-releases/releases/download/v1.0.1-dev.6/picturenest-bundle-1.0.1-dev.6.raucb",
-  "size": 214076239,
-  "released": "2026-11-30T21:15:18Z",
-  "notes": "Accelerometer (double tap = next photo, automatic rotation), battery clock, smoother video transitions, home screen app fix"
+  "bundle": "https://github.com/picturenest/picturenest-releases/releases/download/v1.0.1-dev.7/picturenest-bundle-1.0.1-dev.7.raucb",
+  "size": 214088527,
+  "released": "2026-12-01T20:47:23Z",
+  "notes": "Automatic rotation fixed in all positions, videos keep playing until they have faded out, blurred background behind videos"
 }
