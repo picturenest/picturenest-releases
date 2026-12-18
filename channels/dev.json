@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1-dev.7",
+  "version": "1.0.1-dev.8",
   "compatible": "picturenest-cm4",
-  "bundle": "https://github.com/picturenest/picturenest-releases/releases/download/v1.0.1-dev.7/picturenest-bundle-1.0.1-dev.7.raucb",
-  "size": 214088527,
-  "released": "2026-12-01T20:47:23Z",
-  "notes": "Automatic rotation fixed in all positions, videos keep playing until they have faded out, blurred background behind videos"
+  "bundle": "https://github.com/picturenest/picturenest-releases/releases/download/v1.0.1-dev.8/picturenest-bundle-1.0.1-dev.8.raucb",
+  "size": 215325519,
+  "released": "2026-12-18T18:44:48Z",
+  "notes": "Clock mode (digital, flip, analog), art mode with museum artworks, dimmed clock at night"
 }
